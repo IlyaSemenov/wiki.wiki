@@ -70,6 +70,9 @@ Create initial `package.json`:
     "extends": [
       "@commitlint/config-conventional"
     ]
+  },
+  "resolutions": {
+    "typescript": "^4"
   }
 }
 ```
