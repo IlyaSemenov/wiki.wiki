@@ -18,7 +18,7 @@ charset = utf-8
 indent_style = tab
 indent_size = 2
 
-[{*.json, *.md}]
+[{package.json,*.yml,*.yaml,*.md}]
 indent_style = space
 ```
 
@@ -50,12 +50,6 @@ Create initial `package.json`:
   },
   "tap": {
     "coverage": false,
-    "node-arg": [
-      "-r",
-      "dotenv/config",
-      "-r",
-      "tsconfig-paths/register"
-    ],
     "test-env": [
       "TS_NODE_TRANSPILE_ONLY=1",
       "TS_NODE_COMPILER_OPTIONS={\"module\":\"commonjs\"}"
